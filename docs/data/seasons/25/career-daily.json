@@ -1,4 +1,4 @@
-{"season":25,"generatedAt":1796195678164,"rows":[
+{"season":25,"generatedAt":1796299263065,"rows":[
 {"player":"DarthKcaj-1443","day":1791417600000,"eliminations":162,"deaths":36,"assists":63,"gamesWon":4,"gamesPlayed":4},
 {"player":"DarthKcaj-1443","day":1791504000000,"eliminations":290,"deaths":89,"assists":81,"gamesWon":8,"gamesPlayed":12},
 {"player":"DarthKcaj-1443","day":1791590400000,"eliminations":403,"deaths":160,"assists":199,"gamesWon":15,"gamesPlayed":24},
@@ -53,5 +53,6 @@
 {"player":"DarthKcaj-1443","day":1795824000000,"eliminations":3618,"deaths":1632,"assists":1262,"gamesWon":101,"gamesPlayed":202},
 {"player":"DarthKcaj-1443","day":1795910400000,"eliminations":4016,"deaths":1778,"assists":1382,"gamesWon":115,"gamesPlayed":224},
 {"player":"DarthKcaj-1443","day":1795996800000,"eliminations":4097,"deaths":1820,"assists":1398,"gamesWon":116,"gamesPlayed":230},
-{"player":"DarthKcaj-1443","day":1796169600000,"eliminations":4097,"deaths":1820,"assists":1398,"gamesWon":116,"gamesPlayed":230}
+{"player":"DarthKcaj-1443","day":1796169600000,"eliminations":4097,"deaths":1820,"assists":1398,"gamesWon":116,"gamesPlayed":230},
+{"player":"DarthKcaj-1443","day":1796256000000,"eliminations":4527,"deaths":2065,"assists":1483,"gamesWon":125,"gamesPlayed":256}
 ]}

@@ -1,7 +1,7 @@
 {
   "layoutVersion": 2,
-  "generatedAt": 1796862079447,
-  "heartbeatAt": 1796862079447,
+  "generatedAt": 1796957585833,
+  "heartbeatAt": 1796957585833,
   "gamemode": "competitive",
   "platform": "pc",
   "players": [
@@ -13,11 +13,11 @@
     "Lank-21912",
     "Kiddo-11482"
   ],
-  "currentSeason": 25,
-  "maxSeason": 25,
-  "seasonStart": 1791417600000,
+  "currentSeason": 2666,
+  "maxSeason": 2666,
+  "seasonStart": 1796947200000,
   "seasonByPlayer": {
-    "DarthKcaj-1443": 25,
+    "DarthKcaj-1443": 2666,
     "Kiddo-11482": 22,
     "Kieness-6123": 24,
     "KiwiCore-1324": 23,
@@ -25,7 +25,7 @@
     "Tones-11680": 24
   },
   "playerSeason": {
-    "DarthKcaj-1443": 25,
+    "DarthKcaj-1443": 2666,
     "Kiddo-11482": 22,
     "Kieness-6123": 24,
     "KiwiCore-1324": 24,
@@ -53,10 +53,15 @@
       "season": 25,
       "firstDay": 1791417600000,
       "lastDay": 1796860800000
+    },
+    {
+      "season": 2666,
+      "firstDay": 1796947200000,
+      "lastDay": 1796947200000
     }
   ],
   "lastPoll": {
-    "at": 1796862079447,
+    "at": 1796957585833,
     "source": "poll",
     "ok": [
       "Kieness-6123",

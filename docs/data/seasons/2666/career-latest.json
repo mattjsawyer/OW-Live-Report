@@ -1,0 +1,12 @@
+{"season":2666,"generatedAt":1796957585833,"rows":[
+{"player":"DarthKcaj-1443","hero":"all-heroes","time":1796957566633,"eliminations":119,"deaths":44,"assists":102,"healingDone":47675,"healingPer10Min":6476,"gamesWon":3,"gamesPlayed":6,"winPercentage":null,"timePlayed":4417},
+{"player":"DarthKcaj-1443","hero":"ana","time":1796957566633,"eliminations":3,"deaths":4,"assists":8,"healingDone":5809,"healingPer10Min":9961,"gamesWon":null,"gamesPlayed":0,"winPercentage":null,"timePlayed":350},
+{"player":"DarthKcaj-1443","hero":"brigitte","time":1796957566633,"eliminations":9,"deaths":3,"assists":12,"healingDone":7710,"healingPer10Min":13416,"gamesWon":null,"gamesPlayed":0,"winPercentage":null,"timePlayed":345},
+{"player":"DarthKcaj-1443","hero":"illari","time":1796957566633,"eliminations":7,"deaths":6,"assists":7,"healingDone":7630,"healingPer10Min":11148,"gamesWon":null,"gamesPlayed":1,"winPercentage":null,"timePlayed":411},
+{"player":"DarthKcaj-1443","hero":"kiriko","time":1796957566633,"eliminations":16,"deaths":2,"assists":24,"healingDone":10091,"healingPer10Min":10780,"gamesWon":1,"gamesPlayed":1,"winPercentage":100,"timePlayed":562},
+{"player":"DarthKcaj-1443","hero":"lucio","time":1796957566633,"eliminations":3,"deaths":1,"assists":3,"healingDone":2802,"healingPer10Min":11018,"gamesWon":null,"gamesPlayed":0,"winPercentage":null,"timePlayed":153},
+{"player":"DarthKcaj-1443","hero":"mauga","time":1796957566633,"eliminations":64,"deaths":16,"assists":20,"healingDone":3850,"healingPer10Min":1445,"gamesWon":1,"gamesPlayed":2,"winPercentage":54,"timePlayed":1599},
+{"player":"DarthKcaj-1443","hero":"mercy","time":1796957566633,"eliminations":null,"deaths":3,"assists":4,"healingDone":2595,"healingPer10Min":8253,"gamesWon":null,"gamesPlayed":0,"winPercentage":null,"timePlayed":189},
+{"player":"DarthKcaj-1443","hero":"reinhardt","time":1796957566633,"eliminations":2,"deaths":2,"assists":null,"healingDone":null,"healingPer10Min":null,"gamesWon":null,"gamesPlayed":0,"winPercentage":null,"timePlayed":159},
+{"player":"DarthKcaj-1443","hero":"zenyatta","time":1796957566633,"eliminations":15,"deaths":7,"assists":24,"healingDone":7187,"healingPer10Min":6629,"gamesWon":1,"gamesPlayed":1,"winPercentage":97,"timePlayed":651}
+]}

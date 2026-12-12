@@ -1,4 +1,4 @@
-{"season":2666,"generatedAt":1796957585833,"rows":[
+{"season":2666,"generatedAt":1797043796267,"rows":[
 {"player":"DarthKcaj-1443","hero":"ana","day":1796947200000,"eliminations":3,"deaths":4,"assists":8,"gamesPlayed":0,"timePlayed":350},
 {"player":"DarthKcaj-1443","hero":"brigitte","day":1796947200000,"eliminations":9,"deaths":3,"assists":12,"gamesPlayed":0,"timePlayed":345},
 {"player":"DarthKcaj-1443","hero":"illari","day":1796947200000,"eliminations":7,"deaths":6,"assists":7,"gamesPlayed":1,"timePlayed":411},
@@ -7,5 +7,18 @@
 {"player":"DarthKcaj-1443","hero":"mauga","day":1796947200000,"eliminations":64,"deaths":16,"assists":20,"gamesPlayed":2,"timePlayed":1599},
 {"player":"DarthKcaj-1443","hero":"mercy","day":1796947200000,"eliminations":null,"deaths":3,"assists":4,"gamesPlayed":0,"timePlayed":189},
 {"player":"DarthKcaj-1443","hero":"reinhardt","day":1796947200000,"eliminations":2,"deaths":2,"assists":null,"gamesPlayed":0,"timePlayed":159},
-{"player":"DarthKcaj-1443","hero":"zenyatta","day":1796947200000,"eliminations":15,"deaths":7,"assists":24,"gamesPlayed":1,"timePlayed":651}
+{"player":"DarthKcaj-1443","hero":"zenyatta","day":1796947200000,"eliminations":15,"deaths":7,"assists":24,"gamesPlayed":1,"timePlayed":651},
+{"player":"DarthKcaj-1443","hero":"ana","day":1797033600000,"eliminations":3,"deaths":4,"assists":8,"gamesPlayed":0,"timePlayed":350},
+{"player":"DarthKcaj-1443","hero":"brigitte","day":1797033600000,"eliminations":9,"deaths":3,"assists":12,"gamesPlayed":0,"timePlayed":345},
+{"player":"DarthKcaj-1443","hero":"dmon","day":1797033600000,"eliminations":11,"deaths":3,"assists":1,"gamesPlayed":1,"timePlayed":342},
+{"player":"DarthKcaj-1443","hero":"illari","day":1797033600000,"eliminations":7,"deaths":6,"assists":7,"gamesPlayed":1,"timePlayed":411},
+{"player":"DarthKcaj-1443","hero":"kiriko","day":1797033600000,"eliminations":19,"deaths":4,"assists":37,"gamesPlayed":1,"timePlayed":943},
+{"player":"DarthKcaj-1443","hero":"lucio","day":1797033600000,"eliminations":3,"deaths":1,"assists":3,"gamesPlayed":0,"timePlayed":153},
+{"player":"DarthKcaj-1443","hero":"mauga","day":1797033600000,"eliminations":199,"deaths":51,"assists":61,"gamesPlayed":8,"timePlayed":5393},
+{"player":"DarthKcaj-1443","hero":"mercy","day":1797033600000,"eliminations":null,"deaths":3,"assists":4,"gamesPlayed":0,"timePlayed":189},
+{"player":"DarthKcaj-1443","hero":"orisa","day":1797033600000,"eliminations":3,"deaths":3,"assists":1,"gamesPlayed":0,"timePlayed":250},
+{"player":"DarthKcaj-1443","hero":"ramattra","day":1797033600000,"eliminations":29,"deaths":23,"assists":6,"gamesPlayed":2,"timePlayed":1400},
+{"player":"DarthKcaj-1443","hero":"reinhardt","day":1797033600000,"eliminations":8,"deaths":5,"assists":1,"gamesPlayed":0,"timePlayed":317},
+{"player":"DarthKcaj-1443","hero":"zarya","day":1797033600000,"eliminations":45,"deaths":7,"assists":18,"gamesPlayed":1,"timePlayed":969},
+{"player":"DarthKcaj-1443","hero":"zenyatta","day":1797033600000,"eliminations":50,"deaths":21,"assists":84,"gamesPlayed":3,"timePlayed":1940}
 ]}

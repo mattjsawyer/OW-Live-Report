@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796957585833,
+  "generatedAt": 1797125582094,
   "divisions": {
     "bronze": {
       "url": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_BronzeTier.f46bc3540601455a7768761396f9310d805052ad.png",
@@ -21,7 +21,7 @@
   "tiers": {
     "1": {
       "url": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_1.10f427bf8f2f16171ce550a90c29626b438f6efd.png",
-      "season": 25
+      "season": 2666
     },
     "2": {
       "url": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png",

@@ -1,7 +1,7 @@
 {
   "layoutVersion": 2,
-  "generatedAt": 1797043796267,
-  "heartbeatAt": 1797043796267,
+  "generatedAt": 1797125582094,
+  "heartbeatAt": 1797125582094,
   "gamemode": "competitive",
   "platform": "pc",
   "players": [
@@ -31,7 +31,7 @@
     "KiwiCore-1324": 24,
     "Lank-21912": 23,
     "Shotdownboyz-1119": 23,
-    "Tones-11680": 24
+    "Tones-11680": 2666
   },
   "seasons": [
     {
@@ -57,11 +57,11 @@
     {
       "season": 2666,
       "firstDay": 1796947200000,
-      "lastDay": 1797033600000
+      "lastDay": 1797120000000
     }
   ],
   "lastPoll": {
-    "at": 1797043796267,
+    "at": 1797125582094,
     "source": "poll",
     "ok": [
       "Kieness-6123",

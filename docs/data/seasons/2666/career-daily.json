@@ -1,4 +1,4 @@
-{"season":2666,"generatedAt":1797318102883,"rows":[
+{"season":2666,"generatedAt":1797395485263,"rows":[
 {"player":"DarthKcaj-1443","day":1796947200000,"eliminations":119,"deaths":44,"assists":102,"gamesWon":3,"gamesPlayed":6},
 {"player":"DarthKcaj-1443","day":1797033600000,"eliminations":386,"deaths":134,"assists":243,"gamesWon":8,"gamesPlayed":18},
 {"player":"DarthKcaj-1443","day":1797120000000,"eliminations":520,"deaths":200,"assists":315,"gamesWon":10,"gamesPlayed":26},
@@ -6,5 +6,7 @@
 {"player":"DarthKcaj-1443","day":1797206400000,"eliminations":520,"deaths":200,"assists":315,"gamesWon":10,"gamesPlayed":26},
 {"player":"Tones-11680","day":1797206400000,"eliminations":134,"deaths":68,"assists":10,"gamesWon":2,"gamesPlayed":7},
 {"player":"DarthKcaj-1443","day":1797292800000,"eliminations":520,"deaths":200,"assists":315,"gamesWon":10,"gamesPlayed":26},
-{"player":"Tones-11680","day":1797292800000,"eliminations":134,"deaths":68,"assists":10,"gamesWon":2,"gamesPlayed":7}
+{"player":"Tones-11680","day":1797292800000,"eliminations":134,"deaths":68,"assists":10,"gamesWon":2,"gamesPlayed":7},
+{"player":"DarthKcaj-1443","day":1797379200000,"eliminations":520,"deaths":200,"assists":315,"gamesWon":10,"gamesPlayed":26},
+{"player":"Tones-11680","day":1797379200000,"eliminations":134,"deaths":68,"assists":10,"gamesWon":2,"gamesPlayed":7}
 ]}

@@ -1,7 +1,7 @@
 {
   "layoutVersion": 2,
-  "generatedAt": 1797523331124,
-  "heartbeatAt": 1797523331124,
+  "generatedAt": 1797555525403,
+  "heartbeatAt": 1797555525403,
   "gamemode": "competitive",
   "platform": "pc",
   "players": [
@@ -57,11 +57,11 @@
     {
       "season": 2666,
       "firstDay": 1796947200000,
-      "lastDay": 1797465600000
+      "lastDay": 1797552000000
     }
   ],
   "lastPoll": {
-    "at": 1797523331124,
+    "at": 1797555525403,
     "source": "poll",
     "ok": [
       "Kieness-6123",

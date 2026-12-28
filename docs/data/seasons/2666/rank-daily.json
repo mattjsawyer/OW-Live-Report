@@ -1,4 +1,4 @@
-{"season":2666,"generatedAt":1798333240665,"rows":[
+{"season":2666,"generatedAt":1798422083212,"rows":[
 {"player":"DarthKcaj-1443","role":"damage","day":1796947200000,"tier":2,"division":"gold","season":2666},
 {"player":"DarthKcaj-1443","role":"support","day":1796947200000,"tier":2,"division":"silver","season":2666},
 {"player":"DarthKcaj-1443","role":"tank","day":1796947200000,"tier":3,"division":"silver","season":2666},
@@ -49,5 +49,8 @@
 {"player":"DarthKcaj-1443","role":"tank","day":1798243200000,"tier":3,"division":"silver","season":2666},
 {"player":"DarthKcaj-1443","role":"damage","day":1798329600000,"tier":1,"division":"gold","season":2666},
 {"player":"DarthKcaj-1443","role":"support","day":1798329600000,"tier":2,"division":"silver","season":2666},
-{"player":"DarthKcaj-1443","role":"tank","day":1798329600000,"tier":3,"division":"silver","season":2666}
+{"player":"DarthKcaj-1443","role":"tank","day":1798329600000,"tier":3,"division":"silver","season":2666},
+{"player":"DarthKcaj-1443","role":"damage","day":1798416000000,"tier":1,"division":"gold","season":2666},
+{"player":"DarthKcaj-1443","role":"support","day":1798416000000,"tier":2,"division":"silver","season":2666},
+{"player":"DarthKcaj-1443","role":"tank","day":1798416000000,"tier":3,"division":"silver","season":2666}
 ]}

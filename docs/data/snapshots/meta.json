@@ -1,7 +1,7 @@
 {
   "layoutVersion": 2,
-  "generatedAt": 1798596759529,
-  "heartbeatAt": 1798596759529,
+  "generatedAt": 1798650996359,
+  "heartbeatAt": 1798650996359,
   "gamemode": "competitive",
   "platform": "pc",
   "players": [
@@ -61,7 +61,7 @@
     }
   ],
   "lastPoll": {
-    "at": 1798596759529,
+    "at": 1798650996359,
     "source": "poll",
     "ok": [
       "Kieness-6123",
